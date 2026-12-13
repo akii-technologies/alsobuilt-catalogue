@@ -9,7 +9,7 @@ license: MIT
 stage: Prod
 stack: Python + Pydantic
 region: EU
-stars: 21666
+stars: 21677
 traits:
   - python
   - mcp
